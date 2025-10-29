@@ -1,0 +1,11 @@
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\bin\Debug\Clínica.exe.config
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\bin\Debug\Clínica.exe
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\bin\Debug\Clínica.pdb
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\obj\Debug\Clínica.csproj.AssemblyReference.cache
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\obj\Debug\Clínica.lstCola.resources
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\obj\Debug\Clínica.Properties.Resources.resources
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\obj\Debug\Clínica.csproj.GenerateResource.cache
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\obj\Debug\Clínica.csproj.CoreCompileInputs.cache
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\obj\Debug\Clínica.exe
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\obj\Debug\Clínica.pdb
+C:\Users\adolf\Documents\Programación_Estructurada\S_10\Clínica\Clínica\obj\Debug\Clínica.exe.config
